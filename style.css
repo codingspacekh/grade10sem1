@@ -1,0 +1,34 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+body {
+    background-color: darkblue;
+    color: white;
+}
+
+table {
+    border-collapse: collapse;
+    width: 90%;
+    margin: 10px auto;
+}
+
+td {
+    border: 2px solid white;
+}
+
+.col1, .col2 {
+    width: 35%;
+}
+
+img, video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.row1 {
+    height: 10%;
+}
